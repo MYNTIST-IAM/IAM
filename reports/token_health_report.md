@@ -1,6 +1,6 @@
 # Token Health Report
 
-**Generated:** 2026-12-01 15:38:27 UTC
+**Generated:** 2026-12-02 21:12:46 UTC
 
 | Token ID | Owner | Role | Score | Status | Repos | Private | Admin | Trend (Last 7) |
 |----------|-------|------|-------|--------|-------|---------|-------|----------------|
