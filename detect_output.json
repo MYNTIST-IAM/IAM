@@ -1,6 +1,8 @@
 {
   "manifests": [
-    "ops/autoheal/20251102/133033842.yml"
+    "ops/autoheal/20261226/52085750.yml",
+    "ops/autoheal/20261226/133033842.yml",
+    "ops/autoheal/20261226/115296346.yml"
   ],
-  "count": 1
+  "count": 3
 }
