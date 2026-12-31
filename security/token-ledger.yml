@@ -14,8 +14,6 @@ tokens:
   role: admin
   state: active
   score_history:
-  - timestamp: '2026-12-24T05:45:39.620295'
-    score: 0.3
   - timestamp: '2026-12-25T05:35:37.414407'
     score: 0.3
   - timestamp: '2026-12-26T05:30:47.445433'
@@ -28,7 +26,9 @@ tokens:
     score: 0.3
   - timestamp: '2026-12-30T05:53:22.277695'
     score: 0.3
-  last_scored: '2026-12-30T05:53:22.277699'
+  - timestamp: '2026-12-31T05:55:04.294056'
+    score: 0.3
+  last_scored: '2026-12-31T05:55:04.294061'
   repository_access:
   - repo_id: 1073211015
     repo_name: IAM
@@ -109,8 +109,6 @@ tokens:
   role: member
   state: active
   score_history:
-  - timestamp: '2026-12-24T05:45:39.620321'
-    score: 0.315
   - timestamp: '2026-12-25T05:35:37.414456'
     score: 0.315
   - timestamp: '2026-12-26T05:30:47.445468'
@@ -123,7 +121,9 @@ tokens:
     score: 0.315
   - timestamp: '2026-12-30T05:53:22.277729'
     score: 0.315
-  last_scored: '2026-12-30T05:53:22.277732'
+  - timestamp: '2026-12-31T05:55:04.294090'
+    score: 0.315
+  last_scored: '2026-12-31T05:55:04.294110'
   repository_access:
   - repo_id: 1073211015
     repo_name: IAM
@@ -153,8 +153,6 @@ tokens:
   role: admin
   state: active
   score_history:
-  - timestamp: '2026-12-24T05:45:39.620335'
-    score: 0.3
   - timestamp: '2026-12-25T05:35:37.414481'
     score: 0.3
   - timestamp: '2026-12-26T05:30:47.445489'
@@ -167,7 +165,9 @@ tokens:
     score: 0.3
   - timestamp: '2026-12-30T05:53:22.277754'
     score: 0.3
-  last_scored: '2026-12-30T05:53:22.277756'
+  - timestamp: '2026-12-31T05:55:04.294136'
+    score: 0.3
+  last_scored: '2026-12-31T05:55:04.294138'
   repository_access:
   - repo_id: 1073211015
     repo_name: IAM
