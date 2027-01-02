@@ -6,10 +6,6 @@
     "status": "Degrading",
     "score_history": [
       {
-        "timestamp": "2026-12-26T05:30:47.445433",
-        "score": 0.3
-      },
-      {
         "timestamp": "2026-12-27T05:20:23.547174",
         "score": 0.3
       },
@@ -32,6 +28,10 @@
       {
         "timestamp": "2027-01-01T06:21:09.654845",
         "score": 0.3
+      },
+      {
+        "timestamp": "2027-01-02T05:45:31.167734",
+        "score": 0.3
       }
     ],
     "repo_access": {
@@ -48,10 +48,6 @@
     "survivability_score": 0.315,
     "status": "Degrading",
     "score_history": [
-      {
-        "timestamp": "2026-12-26T05:30:47.445468",
-        "score": 0.315
-      },
       {
         "timestamp": "2026-12-27T05:20:23.547377",
         "score": 0.315
@@ -75,6 +71,10 @@
       {
         "timestamp": "2027-01-01T06:21:09.654877",
         "score": 0.315
+      },
+      {
+        "timestamp": "2027-01-02T05:45:31.167767",
+        "score": 0.315
       }
     ],
     "repo_access": {
@@ -91,10 +91,6 @@
     "survivability_score": 0.3,
     "status": "Degrading",
     "score_history": [
-      {
-        "timestamp": "2026-12-26T05:30:47.445489",
-        "score": 0.3
-      },
       {
         "timestamp": "2026-12-27T05:20:23.547418",
         "score": 0.3
@@ -117,6 +113,10 @@
       },
       {
         "timestamp": "2027-01-01T06:21:09.654895",
+        "score": 0.3
+      },
+      {
+        "timestamp": "2027-01-02T05:45:31.167787",
         "score": 0.3
       }
     ],
